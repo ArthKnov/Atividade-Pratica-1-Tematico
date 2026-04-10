@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Matrix Saga",
+    "slug": "atividade-pratica-1-tematico",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#000000"
+      }
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
